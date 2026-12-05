@@ -26,7 +26,7 @@ package main
 
 import (
 	"fmt"
-	"github.com/mshafiee/jalali"
+	"github.com/astrology-labs/jalali"
 	"time"
 )
 

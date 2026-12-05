@@ -1,6 +1,6 @@
-[![Go Reference](https://pkg.go.dev/badge/github.com/mshafiee/jalali.svg)](https://pkg.go.dev/github.com/mshafiee/jalali)
+[![Go Reference](https://pkg.go.dev/badge/github.com/astrology-labs/jalali.svg)](https://pkg.go.dev/github.com/astrology-labs/jalali)
 ![Coverage](https://img.shields.io/badge/Coverage-77.2%25-yellow)
-[![Go Report Card](https://goreportcard.com/badge/github.com/mshafiee/jalali)](https://goreportcard.com/report/github.com/mshafiee/jalali)
+[![Go Report Card](https://goreportcard.com/badge/github.com/astrology-labs/jalali)](https://goreportcard.com/report/github.com/astrology-labs/jalali)
 # Jalali
 Jalali is a Go package designed for working with the Persian calendar, also known as the Jalali calendar. This comprehensive library offers an easy-to-use API, allowing developers to efficiently convert dates between the Gregorian and Jalali calendars, perform date arithmetic, and format Jalali dates. The package is built to be compatible with Go's standard time package, ensuring seamless integration into any project requiring support for the Jalali calendar system. With its powerful set of tools, this package is an essential resource for applications that deal with the Persian (Jalali) calendar.
 
@@ -17,13 +17,13 @@ Whether you're developing an application with Persian language support or simply
 To use Jalali in your Go project, simply run:
 
 ```bash
-go get github.com/mshafiee/jalali
+go get github.com/astrology-labs/jalali
 ```
 ## Usage
 Import the package:
 
 ```go
-import "github.com/mshafiee/jalali"
+import "github.com/astrology-labs/jalali"
 ```
 ## Creating Jalali Time
 Create a new Jalali time by calling one of the following functions:
